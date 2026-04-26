@@ -1,0 +1,6 @@
+export { Product, type ProductProps } from './entities/product'
+export { importProduct, type ImportProductDeps } from './use-cases/import-product'
+export { CatalogService } from './services/catalog-service'
+export { TrackingService } from './services/tracking-service'
+export { CurationService } from './services/curation-service'
+export { CollectionAssignmentService } from './services/collection-assignment'

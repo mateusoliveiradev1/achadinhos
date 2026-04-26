@@ -1,0 +1,24 @@
+{
+    "name": "@vitrio/integrations",
+    "version": "0.0.0",
+    "private": true,
+    "type": "module",
+    "exports": {
+        ".": "./src/index.ts"
+    },
+    "scripts": {
+        "typecheck": "tsc --noEmit",
+        "test": "vitest run --passWithNoTests"
+    },
+    "dependencies": {
+        "@upstash/qstash": "^2.10.1",
+        "@vitrio/contracts": "workspace:*",
+        "@vitrio/shared": "workspace:*",
+        "@vitrio/validation": "workspace:*",
+        "cheerio": "1.0.0"
+    },
+    "devDependencies": {
+        "typescript": "^5.7.0",
+        "vitest": "^3.0.0"
+    }
+}

@@ -1,0 +1,27 @@
+{
+    "name": "@vitrio/db",
+    "version": "0.0.0",
+    "private": true,
+    "type": "module",
+    "exports": {
+        ".": "./src/index.ts",
+        "./schema": "./src/schema/index.ts",
+        "./client": "./src/client.ts"
+    },
+    "scripts": {
+        "typecheck": "tsc --noEmit",
+        "db:generate": "drizzle-kit generate",
+        "db:migrate": "drizzle-kit migrate",
+        "db:push": "drizzle-kit push",
+        "db:studio": "drizzle-kit studio"
+    },
+    "dependencies": {
+        "@neondatabase/serverless": "^0.10.0",
+        "drizzle-orm": "^0.38.0"
+    },
+    "devDependencies": {
+        "@types/node": "^25.5.0",
+        "drizzle-kit": "^0.30.0",
+        "typescript": "^5.7.0"
+    }
+}

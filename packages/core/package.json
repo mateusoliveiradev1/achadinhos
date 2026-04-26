@@ -1,0 +1,25 @@
+{
+    "name": "@vitrio/core",
+    "version": "0.0.0",
+    "private": true,
+    "type": "module",
+    "exports": {
+        ".": "./src/index.ts"
+    },
+    "scripts": {
+        "typecheck": "tsc --noEmit",
+        "test": "vitest run --passWithNoTests"
+    },
+    "dependencies": {
+        "@vitrio/contracts": "workspace:*",
+        "@vitrio/db": "workspace:*",
+        "@vitrio/shared": "workspace:*",
+        "@vitrio/validation": "workspace:*",
+        "drizzle-orm": "^0.38.0"
+    },
+    "devDependencies": {
+        "dotenv": "^17.3.1",
+        "typescript": "^5.7.0",
+        "vitest": "^3.0.0"
+    }
+}

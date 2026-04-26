@@ -1,0 +1,126 @@
+@import "tailwindcss";
+@source "../../../../packages/ui/src";
+
+/* ─────────────────────────────────────────────
+   VITRIO ADMIN — Design System v3
+   Shared tokens with storefront
+   ───────────────────────────────────────────── */
+
+@theme {
+    --color-accent: #c2410c;
+    --color-accent-hover: #9a3412;
+    --color-accent-muted: #fff7ed;
+    --color-accent-text: #7c2d12;
+
+    --color-ink: #0c0a09;
+    --color-ink-soft: #1c1917;
+    --color-ink-muted: #57534e;
+
+    --color-paper: #faf9f7;
+    --color-paper-warm: #f5f4f0;
+    --color-paper-deep: #e8e6e1;
+    --color-paper-dark: #d4d1ca;
+
+    --color-cream: #fefdfb;
+
+    --color-success: #166534;
+    --color-success-bg: #ecfdf5;
+    --color-warning: #92400e;
+    --color-warning-bg: #fffbeb;
+    --color-error: #991b1b;
+    --color-error-bg: #fef2f2;
+
+    --font-display: "Instrument Serif", Georgia, serif;
+    --font-body: "DM Sans", system-ui, sans-serif;
+    --font-mono: "IBM Plex Mono", monospace;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=IBM+Plex+Mono:wght@400;500&display=swap');
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-ink);
+    background: var(--color-paper);
+    -webkit-font-smoothing: antialiased;
+    font-size: 14px;
+    line-height: 1.55;
+    letter-spacing: -0.011em;
+}
+
+::selection {
+    background: var(--color-accent-muted);
+    color: var(--color-accent-text);
+}
+
+:focus-visible {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 3px;
+}
+
+::-webkit-scrollbar {
+    width: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--color-paper-dark);
+}
+
+/* Grain */
+.grain::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    opacity: 0.018;
+    pointer-events: none;
+    z-index: 9999;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+/* Sidebar link active state */
+.nav-active {
+    background: var(--color-accent-muted);
+    color: var(--color-accent-text);
+    font-weight: 600;
+}
+
+.nav-link {
+    transition: background 0.15s ease, color 0.15s ease;
+}
+
+.nav-link:hover {
+    background: var(--color-paper-warm);
+    color: var(--color-ink);
+}
+
+/* Stat card */
+.stat-card {
+    border: 1px solid var(--color-paper-deep);
+    transition: border-color 0.25s ease, box-shadow 0.3s ease;
+}
+
+.stat-card:hover {
+    border-color: var(--color-accent);
+    box-shadow: 0 8px 20px -6px rgba(194, 65, 12, 0.08);
+}
+
+/* Table row */
+.tbl-row {
+    border-bottom: 1px solid var(--color-paper-deep);
+    transition: background 0.12s ease;
+}
+
+.tbl-row:hover {
+    background: var(--color-paper-warm);
+}
+
+/* Badge */
+.badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 1px 7px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    line-height: 1.8;
+}
